@@ -11,6 +11,8 @@ Este proyecto es un bot de Discord que habla sobre que es el CO2, en que afecta 
 
 - !Solucion: Son las soluciones al problema.
 
+- !Fuentes: Muestra las fuentes utilizadas para la información del proyecto.
+
 # Tecnologias
 
 - python
